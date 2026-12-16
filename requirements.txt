@@ -1,0 +1,4 @@
+flask
+pandas
+langchain-ollama
+langchain-core
